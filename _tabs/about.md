@@ -10,14 +10,10 @@ order: 1
 # MIT License
 ---
 
-### Hello 👋🏽
+I'm a software engineer in Bangalore, currently at Amazon. I build orchestration systems that let teams ship without waiting on each other.
 
-I'm a software engineer based out of Bangalore. Currently, I'm working at Amazon where I build and maintain orchestration solutions that make it easy for devlopers to iterate and build faster without depending on other teams.
+Most of my work is in distributed systems: the kind that has to scale, and that nobody notices until it breaks. I work on the "nobody notices" part.
 
-I specialize in making distributed architecture that can handle scale.
+I've been building production software for over a decade, 9.5 years of it on industry-leading products, across a range of roles and teams.
 
-I have a coding background of 21 years (started when I was 10), out of which ten years are in products used by actual clients and five with industry leading products.
-
-I have worked in multiple roles across multiple teams and I like to wear different hats as and when the situation demands.
-
-If you want to talk, you can drop me an email at <sarthaktiwari306@gmail.com>.
+This blog is where I write about what I'm learning. If something here is useful, or wrong, I'd like to hear about it. You can reach me at <sarthaktiwari306@gmail.com>.
